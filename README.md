@@ -130,6 +130,10 @@ Sprint planning 23.11.2026:
 
 [Sprint planning 23.11.2026.pdf](https://github.com/user-attachments/files/35265935/Sprint.planning.23.11.2026.pdf)
 
+Sprint planning 30.11.2026:
+
+[Sprint planning 30.11.2026.pdf](https://github.com/user-attachments/files/35604186/Sprint.planning.30.11.2026.pdf)
+
 
 ## Individual robot functionalities
 
