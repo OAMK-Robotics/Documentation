@@ -47,6 +47,9 @@ The broker was later uploaded into a docker file and made usable without the spe
 We used the Prusa CORE one+ to print our cups and our cup holder. Below you can find the schematics for both.
 
 <img width="442" height="445" alt="glass" src="https://github.com/user-attachments/assets/685459d1-b40d-4fc2-a51d-743164658f6f" />
+<img width="1140" height="568" alt="image" src="https://github.com/user-attachments/assets/8fc15f4a-ec70-4105-9cd7-098b56804091" />
+<img width="822" height="514" alt="image" src="https://github.com/user-attachments/assets/e640acf2-0d02-4885-8b36-411799c334fb" />
+
 
 
 
