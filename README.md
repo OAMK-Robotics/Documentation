@@ -118,6 +118,10 @@ Daily meeting 02.12.2026:
 
 [Daily documentation 02.12.2026.pdf](https://github.com/user-attachments/files/35733404/Daily.documentation.02.12.2026.pdf)
 
+Daily meeting 03.12.2026:
+
+[Daily documentation 03.12.2026.pdf](https://github.com/user-attachments/files/35792154/Daily.documentation.03.12.2026.pdf)
+
 
 ### Sprint reviews
 
