@@ -141,6 +141,10 @@ Sprint review 27.11.2026:
 
 [Sprint review 27.11.2026.pdf](https://github.com/user-attachments/files/35739429/Sprint.review.27.11.2026.pdf)
 
+Sprint review 04.12.2026:
+
+[Sprint review 04.12.2026.pdf](https://github.com/user-attachments/files/35868192/Sprint.review.04.12.2026.pdf)
+
 ### Sprint plannings
 
 Sprint planning 09.11.2026:
