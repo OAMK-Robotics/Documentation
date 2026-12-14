@@ -59,9 +59,14 @@ The main bulk of the software for the project is written in Python 3.13, this in
 
 ### Final order of execution
 
-Below you can find a more detailed flow diagram showing the final order of execution for the project demo. This contains the individual tasks of each robot and in which order they're carried out.
+Below you can find a more detailed flow diagram showing how the final order of execution for the project demonstration should be carried out. This contains the individual tasks of each robot and the order in which they should be carried out but this remains theoretical, because of the malfunctions of the Tello drone.
 
 [Flow Diagram (detailed).pdf](https://github.com/user-attachments/files/35615981/Flow.Diagram.detailed.pdf)
+
+Below you can find the actual order of execution for the final demonstration.
+
+[Flow Diagram finalized.pdf](https://github.com/user-attachments/files/36312949/Flow.Diagram.finalized.pdf)
+
 
 ## Daily meetings and Sprint meetings
 
@@ -189,6 +194,10 @@ We decided to use a Raspberry Pi with a headless Linux system in order to start 
 #### Challenges
 
 The Tello drone comes with an array of challenges we had to learn to deal with. The drones battery life is a very limiting factor when it comes to its use. To be able to use it properly we have to use it only for a short duration so that the battery does not run empty. It has an in flight battery life of about 5-8 minutes which means it can't stay in the air for long. Another challenge that came with the drone was its tendency to overheat from being om and ready. The drone can be on and not moving but it will heat up and at a certain point it will be too hot to take off. Another challenge that we had to face was the fact that the drones built in stabilizers wouldn't keep it stable in the air.
+
+#### Final result
+
+We collectively decided not to use the Tello drone in the final demonstration, because of its underlying issues. The drone was far too unreliable to be used effectively. Its constant drift off of its path made it unable to detect the mission pads and thus unable to determine the tables in use. The stabilization software written by us regrettably also was unsuccessful because of the drones poor image recognition software. In the end we replaced the drone with 2 buttons, one for table one and one for table 2. 
 
 ### NAO
 
