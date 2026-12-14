@@ -44,13 +44,16 @@ The broker was later uploaded into a docker file and made usable without the spe
 
 ### 3D Printing
 
-We used the Prusa CORE one+ to print our cups and our cup holder. Below you can find the schematics for both.
+We used the Prusa CORE one+ to print our cups and our cup holder. Below you can find the schematics for all.
 
 <img width="442" height="445" alt="glass" src="https://github.com/user-attachments/assets/685459d1-b40d-4fc2-a51d-743164658f6f" />
 <img width="940" height="368" alt="image" src="https://github.com/user-attachments/assets/8fc15f4a-ec70-4105-9cd7-098b56804091" />
 <img width="622" height="314" alt="image" src="https://github.com/user-attachments/assets/e640acf2-0d02-4885-8b36-411799c334fb" />
 
+Additionally we printed holders for the battery and the buttons that can be attached to the raspberry pis. You can fin those schematics below:
 
+<img width="628" height="298" alt="Holder for button" src="https://github.com/user-attachments/assets/ba69de66-9812-429e-935a-373235c77bdc" />
+<img width="462" height="270" alt="Holder for battery" src="https://github.com/user-attachments/assets/924bd117-8595-4e31-9223-939f44bd7407" />
 
 
 ### Software and code
