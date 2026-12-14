@@ -130,6 +130,17 @@ Daily meeting 03.12.2026:
 
 [Daily documentation 03.12.2026.pdf](https://github.com/user-attachments/files/35792154/Daily.documentation.03.12.2026.pdf)
 
+Daily documentation 08.12.2026:
+
+[Daily documentation 08.12.2026.pdf](https://github.com/user-attachments/files/36321655/Daily.documentation.08.12.2026.pdf)
+
+Daily documentation 09.12.2026:
+
+[Daily documentation 09.12.2026.pdf](https://github.com/user-attachments/files/36321720/Daily.documentation.09.12.2026.pdf)
+
+Daily documentation 10.12.2026:
+
+[Daily documentation 10.12.2026.pdf](https://github.com/user-attachments/files/36321743/Daily.documentation.10.12.2026.pdf)
 
 ### Sprint reviews
 
@@ -152,6 +163,11 @@ Sprint review 27.11.2026:
 Sprint review 04.12.2026:
 
 [Sprint review 04.12.2026.pdf](https://github.com/user-attachments/files/35868192/Sprint.review.04.12.2026.pdf)
+
+Sprint review 11.12.2026:
+
+[Sprint review 11.12.2026.pdf](https://github.com/user-attachments/files/36321763/Sprint.review.11.12.2026.pdf)
+
 
 ### Sprint plannings
 
