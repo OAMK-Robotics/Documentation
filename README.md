@@ -50,7 +50,7 @@ We used the Prusa CORE one+ to print our cups and our cup holder. Below you can 
 <img width="940" height="368" alt="image" src="https://github.com/user-attachments/assets/8fc15f4a-ec70-4105-9cd7-098b56804091" />
 <img width="622" height="314" alt="image" src="https://github.com/user-attachments/assets/e640acf2-0d02-4885-8b36-411799c334fb" />
 
-Additionally we printed holders for the battery and the buttons that can be attached to the raspberry pis. You can fin those schematics below:
+Additionally we printed holders for the battery and the buttons that can be attached to the raspberry pi's. You can fin those schematics below:
 
 <img width="628" height="298" alt="Holder for button" src="https://github.com/user-attachments/assets/ba69de66-9812-429e-935a-373235c77bdc" />
 <img width="462" height="270" alt="Holder for battery" src="https://github.com/user-attachments/assets/924bd117-8595-4e31-9223-939f44bd7407" />
