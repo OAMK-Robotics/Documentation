@@ -55,6 +55,10 @@ Additionally we printed holders for the battery and the buttons that can be atta
 <img width="628" height="298" alt="Holder for button" src="https://github.com/user-attachments/assets/ba69de66-9812-429e-935a-373235c77bdc" />
 <img width="462" height="270" alt="Holder for battery" src="https://github.com/user-attachments/assets/924bd117-8595-4e31-9223-939f44bd7407" />
 
+We also printed a scoop for the sandwich maker:
+
+<img width="901" height="456" alt="scoop for sandwich maker" src="https://github.com/user-attachments/assets/0d176c4e-9210-4800-86e0-484f7ce16aa8" />
+
 
 ### Software and code
 
