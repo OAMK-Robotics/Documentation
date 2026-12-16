@@ -326,3 +326,26 @@ Another challenge has been I2C communication. Both the line-following sensor and
 
 Combining the different functionalities has also required careful coordination. Navigation, obstacle detection and cup monitoring need to operate without interfering with each other. 
 
+### UR5 – Sandwich assembly station
+
+The UR5 is an additional component for the original project scope, responsible for automated sandwich preparation and serving. It receives sandwich orders from NAO through MQTT and prepares the sandwich using predefined robot movements.
+
+#### Robot movements
+
+The robot movements were programmed using the PolyScope Teach Pendant and divided into two separate programs: deli.urp, which prepares the sandwich and moves it to the serving position and deli_return_tray.urp, which returns the tray to its original position.
+
+#### Remote control code
+
+The UR5 is connected to a laptop via Ethernet. The remote control functionality is implemented in Python using TCP socket communication and the UR Dashboard Server API on port 29999. The laptop loads and starts the robot programs and monitors their execution states to ensure that the programs are executed sequentially.
+
+#### Raspberry Pi and MQTT communication
+
+A Raspberry Pi 4 acts as an intermediary between the MQTT broker and the laptop. It receives sandwich orders using the Paho MQTT library and forwards them to the laptop as JSON messages over TCP. After receiving a successful completion response, the Raspberry Pi publishes a notification to NAO and activates green LEDs as an additional visual indication that the sandwich is ready.
+
+#### Challenges
+
+The standard gripper was not suitable for picking up the different food ingredients, so custom scoop attachments were designed and 3D-printed. These attachments broke a few times during movement prototyping when they hit the table or ingredient holder at an incorrect angle. The robot's movements also required several adjustments to ensure safer and smoother operation, particularly when handling mayonnaise. 
+Other technical challenges included establishing reliable network communication between the Raspberry Pi, laptop and UR5 and implementing sequential program execution through the Dashboard Server API.
+
+Initially sandwich ordering was implemented using a physical button connected to the Raspberry Pi. After integrating NAO as the customer interface, the button became unnecessary. The MQTT client could also have been implemented directly on the laptop, eliminating the need for the Raspberry Pi as an intermediary.
+
